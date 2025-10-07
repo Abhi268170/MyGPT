@@ -27,8 +27,8 @@ The project is organized into the following directories:
 
 1.  **Clone the repository:**
     ```bash
-    git clone https://github.com/your-username/your-repository.git
-    cd your-repository
+    git clone https://github.com/Abhi268170/MyGPT.git
+    cd MyGPT
     ```
 
 2.  **Create a virtual environment:**
